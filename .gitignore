@@ -5,6 +5,8 @@ venv/*
 # dataを公開したい場合は./data_public/に挿入
 data/
 data/*
+log
+log/
 logs
 logs/
 logs/*
