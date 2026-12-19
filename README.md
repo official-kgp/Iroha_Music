@@ -1,6 +1,6 @@
 <div align="center">
     <h1>いろはMusicBot</h1>
-    <img src="https://suiten-srw2840iaq.edgeone.dev/かざま隊_20251206_130658_0000.png" alt="IrohaMusic Logo" width="200" height="200">
+    <img src="https://img.suiten.site/Image/Iroha-Music-logo.png" alt="IrohaMusic Logo" width="200" height="200">
     <h2>📕総合ガイド</h2>
     
 [![license](https://img.shields.io/github/license/ryo-ma/github-profile-trophy)](https://github.com/Suiten728/Iroha_Music/blob/main/LICENSE)
